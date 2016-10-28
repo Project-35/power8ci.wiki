@@ -1,1 +1,2 @@
-Welcome to the power8ci wiki!
+Welcome to the POWER8 CI wiki!
+[Fall 2016 Status Blog](https://github.com/Project-35/power8ci/wiki/Fall-2016.md) 
