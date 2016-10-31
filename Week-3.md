@@ -18,4 +18,4 @@ Past Week:
 
 
 Upcoming week:  
-Begin working on Problem Statement
+* Begin working on Problem Statement
