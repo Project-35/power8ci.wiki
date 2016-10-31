@@ -19,6 +19,10 @@ Reviewed our Problem Statement.
 Upcoming Week:  
 Work on Requirements Document  
 Conference Call with IBM on Thursday
+
+
+
+
 Schedule conference Call with Gerrit
 
 
