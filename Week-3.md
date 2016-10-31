@@ -14,7 +14,7 @@ Derek:
 -------------
 Past Week:  
 Meet with IBM client (Gerrit) on Tuesday.
-Meet with OSL director (Lance) on Thursday.
+
 
 Upcoming week:  
 Begin working on Problem Statement
