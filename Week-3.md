@@ -13,9 +13,8 @@ Work on Problem Statement
 Derek:  
 -------------
 Past Week:  
-* Meeting with IBM client (Gerrit) on Tuesday.
-* Meeting with OSL director (Lance) on Thursday.
-
+Meeting with IBM client (Gerrit) on Tuesday.  
+Meeting with OSL director (Lance) on Thursday.
 
 Upcoming week:  
-* Begin working on Problem Statement
+Begin working on Problem Statement
