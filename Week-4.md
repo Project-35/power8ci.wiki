@@ -10,3 +10,13 @@ Had conference call with multiple people at IBM discussing current project and p
 Upcoming Week:  
 Revise Problem Statement  
 Start work on Requirements Document  
+
+Derek Wong:
+--------------
+Past Week:  
+Looked over our Problem Statement.  
+Had conference call with multiple people at IBM discussing current project and previous work done.   
+
+Upcoming Week:  
+Edit our Problem Statement  
+Begin working on Requirements Document  
