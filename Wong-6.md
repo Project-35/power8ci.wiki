@@ -1,8 +1,8 @@
 Derek Wong - Week 6 Status
 ==========================
-This Week:
-Went over requirement doc. with group.
-Meeting with IBM client on Thursday.
+This Week:     
+Went over requirement doc. with group.     
+Meeting with IBM client on Thursday.     
 
-Next Week:
+Next Week:     
 Create user stories for requirement doc./design doc.
