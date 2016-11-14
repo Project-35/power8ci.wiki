@@ -21,11 +21,11 @@ Work on Requirements Document
 Conference Call with IBM on Thursday                          
 Schedule conference Call with Gerrit
 
-Derek Wong:
+Thomas Olson:
 --------------
-Past Week:
+Past Week:  
 Got feedback from Gerrit for our Problem Statement and revised it with his feedback
 
-Upcoming Week:
-Work on the initial draft of the Requirements Document
+Upcoming Week:  
+Work on the initial draft of the Requirements Document  
 Conference Call with IBM on Thursday
