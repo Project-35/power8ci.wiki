@@ -20,3 +20,13 @@ Had conference call with multiple people at IBM discussing current project and p
 Upcoming Week:  
 Edit our Problem Statement  
 Begin working on Requirements Document  
+
+Derek Wong:
+--------------
+Past Week:  
+Finished first draft of Problem Statement and submitted it to Gerrit for review
+Had conference call with IBM and OSU folks discussing current project, previous work done and establishing some milestones.
+
+Upcoming Week:  
+Edit and revise the Problem Statement with feedback from Gerrit
+Work on the Requirements Document 
