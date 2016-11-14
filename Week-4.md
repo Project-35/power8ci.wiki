@@ -25,7 +25,7 @@ Thomas Olson:
 --------------
 Past Week:  
 Finished first draft of Problem Statement and submitted it to Gerrit for review.  
-Had conference call with IBM and OSU folks discussing current project, previous work done and establishing some milestones.
+Had conference call with IBM stakeholders and OSU folks discussing current project, previous work done and establishing some milestones.
 
 Upcoming Week:  
 Edit and revise the Problem Statement with feedback from Gerrit.  
