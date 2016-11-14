@@ -21,7 +21,7 @@ Upcoming Week:
 Edit our Problem Statement  
 Begin working on Requirements Document  
 
-Derek Wong:
+Thomas Olson:
 --------------
 Past Week:  
 Finished first draft of Problem Statement and submitted it to Gerrit for review
