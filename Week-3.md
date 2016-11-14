@@ -22,7 +22,7 @@ Begin working on Problem Statement
 Thomas Olson:
 -------------
 Past Week:  
-Met with main IBM client Gerrit Huizenga on Tuesday.
+Met with main IBM client Gerrit Huizenga on Tuesday.  
 Met with OSU OSL director Lance Albertson on Thursday.
 
 Upcoming week:  
