@@ -24,9 +24,9 @@ Begin working on Requirements Document
 Thomas Olson:
 --------------
 Past Week:  
-Finished first draft of Problem Statement and submitted it to Gerrit for review.
+Finished first draft of Problem Statement and submitted it to Gerrit for review.  
 Had conference call with IBM and OSU folks discussing current project, previous work done and establishing some milestones.
 
 Upcoming Week:  
-Edit and revise the Problem Statement with feedback from Gerrit.
+Edit and revise the Problem Statement with feedback from Gerrit.  
 Work on the Requirements Document.
