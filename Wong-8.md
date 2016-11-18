@@ -1,6 +1,6 @@
 Derek Wong - Week 8 Status
 ==========================
-This week:
+This week:                      
 Completed my 3 piece of technology for the tech document.                     
 Had a meeting with IBM on Thursday.               
 Met with group to compile all of our parts together into one document.                
