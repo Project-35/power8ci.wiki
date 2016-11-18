@@ -7,5 +7,5 @@ Met with group to compile all of our parts together into one document.
 Discuss with group about design document.                
 
 Next week:       
-Work on my part for the design document.
+Work on my part for the design document.                       
 Meet with group to merge our parts together.       
