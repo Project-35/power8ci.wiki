@@ -1,10 +1,12 @@
-Leon Leighton - Week 2 Status
+Leon Leighton - Week 3 Status
 =============================  
 
 Past Week:  
-Scheduled new conference call date/times with IBM for winter term.   
-Continued to read about Ansible.  
+Created Ubuntu VM on OSL's OpenPower OpenStack cluster.
+Did proof of concept install of Jenkins with Ansible.
+Had conference call with IBM:
+-  Discussed CIAAS and travis file compatability
 
 Next Week:  
-Work with OSL to setup testing environment.  
-Continue work on Ansible playbook for Jenkins. 
+Work on updating Design Document. 
+Clarify with IBM which parts of previous work (such as CIAAS) that they may want us to use.
