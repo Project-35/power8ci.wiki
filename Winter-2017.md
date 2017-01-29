@@ -7,4 +7,4 @@
 [Week 7](https://github.com/Project-35/power8ci/wiki/Week-w7)  
 [Week 8](https://github.com/Project-35/power8ci/wiki/Week-w8)  
 [Week 9](https://github.com/Project-35/power8ci/wiki/Week-w9)  
-[Week 10](https://github.com/Project-35/power8ci/wiki/Week-10)  
+[Week 10](https://github.com/Project-35/power8ci/wiki/Week-w10)  
