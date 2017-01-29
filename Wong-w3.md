@@ -1,9 +1,10 @@
-Derek Wong - Week 2 Status
+Derek Wong - Week 3 Status
 ==========================
 Past Week:  
-Set up meeting times with TA and IBM                             
-Discussed about how we are beginning our project                                 
+Meeting with TA to discuss about alpha stage of our project.  
+Meeting with IBM discussing where we are at with our project.   
+Set up group meeting time for next week.
 
 Next Week:                           
-Plan out our project and schedules                                
-Split up Group work                                 
+Revise design document to better fit requirements.   
+Work on alpha stage of project.                          
