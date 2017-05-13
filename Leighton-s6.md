@@ -12,4 +12,5 @@ Next Week:
 Finish Midterm Progress Report.  
 Proxy connection to Jenkins interface through Apache for TLS support.  
 Continue to troubleshoot build issues in Docker.  
+EXPO!!! (Friday)  
 
