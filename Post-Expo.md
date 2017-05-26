@@ -1,1 +1,1 @@
-https://github.com/Project-35/power8ci/wiki/Post-Expo---Leon-Leighton
+[Leon Leighton)(https://github.com/Project-35/power8ci/wiki/Post-Expo---Leon-Leighton)
