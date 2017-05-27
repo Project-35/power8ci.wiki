@@ -5,7 +5,7 @@ What's the biggest skill you've learned? What skills do you see yourself using i
 I learned a lot about communication and teamwork. It is very valuable life skill that I can apply to anywhere in the future. In a development team, having good communication is what gets work done and having a good workflow. Having a well defined plan of goals and milestone can greatly improve efficiency. I will be applying all the skills I learned in my future job as a software developer. I also learned a lot of Jenkins as well. Jenkins is used by many development team because continuous integration is a very useful tool in developing software.  
 
 What did you like about the project, and what did you not?             
-
+I liked that our project involves Jenkins because my previous job was using this and I could easily relate to it. I also got to learn more about what it does. I didn't like that our project didn't involve much coding because that was what I was hoping to do from the start.
 
 What did you learn from your teammates?           
 I learned new technologies from my teammates that I didn't know existed, such as ansible and openstack. 
